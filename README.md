@@ -1,3 +1,7 @@
+## What does this fork add?
+
+All this fork has done is packaged all the cores into the main branch and served a Github page. The use of this is that now you can visit jeffery1uz2.github.io/EmulatorJS and all the cores will be fully available. This is in case your device has been blocked from accessing emulatorJS's servers (like hypothetically if you were to use a Google Chromebook at school). The cores, interface and rest of the README is all EmulatorJS's work - do not credit me for any of this work.
+
 <div align="center">
 
 <img width="300" src="docs/Logo-light.png#gh-dark-mode-only" alt="EmulatorJS Dark Mode Logo">
